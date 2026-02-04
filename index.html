@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lalitha Giridhar | Signal Processing & Wireless Communications</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">Lalitha Giridhar</div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#research" class="nav-link">Research</a></li>
+                <li><a href="#publications" class="nav-link">Publications</a></li>
+                <li><a href="#news" class="nav-link">News</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="wave">👋</span> Hi, I'm <span class="gradient-text">Lalitha Giridhar</span>
+                </h1>
+                <p class="hero-subtitle">Signal Processing Engineer</p>
+                <p class="hero-description">
+                    PhD Candidate at UC Santa Barbara | Tera-Hertz & mmWave Communication Systems |
+                    Radar Sensing & System Design
+                </p>
+                <div class="hero-buttons">
+                    <a href="#research" class="btn btn-primary">Explore My Research</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="mailto:lalitha@ucsb.edu" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="http://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://scholar.google.com" target="_blank" class="social-link" aria-label="Google Scholar">
+                        <i class="fas fa-graduation-cap"></i>
+                    </a>
+                    <a href="https://github.com/lalithag7997" target="_blank" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-container">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                        <!-- Replace with: <img src="images/profile.jpg" alt="Lalitha Giridhar"> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="100">
+                <div class="about-text">
+                    <p>
+                        I'm a sixth-year PhD candidate at UC Santa Barbara's <strong>Wireless Communication and Sensornets Laboratory</strong>,
+                        supervised by Professor Upamanyu Madhow. My research centers on signal processing for wireless communications
+                        and radar systems, particularly focusing on mmWave and Tera-Hertz systems, Line-of-Sight MIMO, and distributed
+                        MIMO radar networks.
+                    </p>
+                    <p>
+                        My doctoral work addresses robust and efficient short-range and long-range LoS MIMO communication systems,
+                        with particular attention to system-level challenges such as transceiver panel misalignment and link-range mismatch.
+                        I have recently expanded into integrated communication and sensing through self-calibrating distributed MIMO radar networks.
+                    </p>
+                    <p>
+                        I'm passionate about bridging academic research with practical system constraints and collaborative development.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                        <i class="fas fa-satellite-dish"></i>
+                        <h3>Wireless Communications</h3>
+                        <p>mmWave & THz Systems, LoS MIMO</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                        <i class="fas fa-radar"></i>
+                        <h3>Radar Systems</h3>
+                        <p>Distributed MIMO Radar Networks</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                        <i class="fas fa-wave-square"></i>
+                        <h3>Signal Processing</h3>
+                        <p>Adaptive Equalization, System Design</p>
+                    </div>
+                    <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
+                        <i class="fas fa-microchip"></i>
+                        <h3>System Implementation</h3>
+                        <p>Hardware Constraints, Real-world Solutions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section id="research" class="research section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Research Areas</h2>
+            <div class="research-grid">
+                <div class="research-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="research-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>mmWave & Tera-Hertz Systems</h3>
+                    <p>
+                        Developing advanced communication systems for next-generation wireless networks,
+                        exploring the potential of millimeter-wave and terahertz frequencies.
+                    </p>
+                    <div class="research-tags">
+                        <span class="tag">5G/6G</span>
+                        <span class="tag">High-Frequency</span>
+                        <span class="tag">Beamforming</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="research-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <h3>Line-of-Sight MIMO</h3>
+                    <p>
+                        Designing robust communication systems for LoS MIMO scenarios, addressing challenges
+                        like transceiver misalignment and range mismatch in practical deployments.
+                    </p>
+                    <div class="research-tags">
+                        <span class="tag">MIMO</span>
+                        <span class="tag">Spatial Multiplexing</span>
+                        <span class="tag">Reflect-arrays</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="research-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>Distributed MIMO Radar</h3>
+                    <p>
+                        Creating self-calibrating radar networks that integrate communication and sensing,
+                        enabling advanced applications in autonomous systems and IoT.
+                    </p>
+                    <div class="research-tags">
+                        <span class="tag">Radar Networks</span>
+                        <span class="tag">Self-Calibration</span>
+                        <span class="tag">Sensor Fusion</span>
+                    </div>
+                </div>
+
+                <div class="research-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="research-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>System-Level Optimization</h3>
+                    <p>
+                        Bridging theory and practice by addressing real-world constraints in wireless system design,
+                        including hardware limitations and deployment challenges.
+                    </p>
+                    <div class="research-tags">
+                        <span class="tag">Hardware-aware</span>
+                        <span class="tag">Optimization</span>
+                        <span class="tag">Practical Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Publications Section -->
+    <section id="publications" class="publications section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Selected Publications</h2>
+            <div class="publications-list">
+                <div class="publication-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="pub-year">2025</div>
+                    <div class="pub-content">
+                        <h3 class="pub-title">mmSnap: Bayesian One-Shot Fusion in a Self-Calibrated mmWave Radar Network</h3>
+                        <p class="pub-authors">Banik, <strong>L. Giridhar</strong>, Kattekola, Pallaprolu, Mostofi, Sabharwal, Madhow</p>
+                        <p class="pub-venue"><i class="fas fa-file-alt"></i> IEEE RadarConf25</p>
+                        <div class="pub-links">
+                            <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="publication-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="pub-year">2024</div>
+                    <div class="pub-content">
+                        <h3 class="pub-title">Creating Spatial Degrees of Freedom for Long-range LoS MIMO using Reflect-arrays</h3>
+                        <p class="pub-authors"><strong>L. Giridhar</strong>, et al.</p>
+                        <p class="pub-venue"><i class="fas fa-file-alt"></i> IEEE SPAWC, Lucca, Italy</p>
+                        <div class="pub-links">
+                            <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="publication-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="pub-year">2022</div>
+                    <div class="pub-content">
+                        <h3 class="pub-title">Adaptive Space-Time Equalization with Spatial Oversampling for Misaligned LoS MIMO</h3>
+                        <p class="pub-authors"><strong>L. Giridhar</strong>, et al.</p>
+                        <p class="pub-venue"><i class="fas fa-file-alt"></i> IEEE WCNC, Austin, TX</p>
+                        <div class="pub-links">
+                            <a href="#" class="pub-link"><i class="fas fa-file-pdf"></i> PDF</a>
+                            <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="publication-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="pub-year">2019</div>
+                    <div class="pub-content">
+                        <h3 class="pub-title">A Novel Approach to OCR Using Image Recognition Based Classification for Ancient Tamil Inscriptions</h3>
+                        <p class="pub-authors"><strong>L. Giridhar</strong>, et al.</p>
+                        <p class="pub-venue"><i class="fas fa-file-alt"></i> arXiv:1907.04917</p>
+                        <div class="pub-links">
+                            <a href="https://arxiv.org/abs/1907.04917" target="_blank" class="pub-link"><i class="fas fa-external-link-alt"></i> arXiv</a>
+                            <a href="#" class="pub-link"><i class="fas fa-quote-right"></i> Cite</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="publications-cta" data-aos="fade-up">
+                <a href="https://scholar.google.com" target="_blank" class="btn btn-primary">
+                    <i class="fas fa-graduation-cap"></i> View All on Google Scholar
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Timeline Section -->
+    <section id="news" class="news section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">News & Updates</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">August 2024</div>
+                        <h3>Advanced to PhD Candidacy</h3>
+                        <p>Successfully completed PhD Qualifier and advanced to candidacy at UC Santa Barbara.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Summer 2025</div>
+                        <h3>Internship at MaxLinear</h3>
+                        <p>Working on high-speed interconnect systems at MaxLinear, Carlsbad, CA.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2022, 2024</div>
+                        <h3>Graduate Student Mentor</h3>
+                        <p>Mentored capstone projects for undergraduate students.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">October 2023</div>
+                        <h3>SRC Student Spotlight</h3>
+                        <p>Featured in Semiconductor Research Corporation student spotlight.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">July 2023</div>
+                        <h3>CUbiC Young Investigators Spotlight</h3>
+                        <p>Featured in Columbia University CUbiC Young Investigators spotlight.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-up" data-aos-delay="600">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">March 2023</div>
+                        <h3>M.S. Degree Completed</h3>
+                        <p>Earned M.S. in Electrical and Computer Engineering with focus on Wireless Communications from UC Santa Barbara.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-content" data-aos="fade-up" data-aos-delay="100">
+                <p class="contact-description">
+                    I'm always interested in discussing research collaborations, opportunities, or just connecting
+                    with fellow researchers in wireless communications and signal processing.
+                </p>
+
+                <div class="contact-grid">
+                    <a href="mailto:lalitha@ucsb.edu" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <h3>Email</h3>
+                        <p>lalitha@ucsb.edu</p>
+                    </a>
+
+                    <a href="http://linkedin.com" target="_blank" class="contact-card">
+                        <i class="fab fa-linkedin"></i>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+                    </a>
+
+                    <a href="https://scholar.google.com" target="_blank" class="contact-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>Google Scholar</h3>
+                        <p>View publications</p>
+                    </a>
+
+                    <div class="contact-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Location</h3>
+                        <p>UC Santa Barbara, CA</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Lalitha Giridhar. All rights reserved.</p>
+            <p>Built with passion for signal processing and wireless communications.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
